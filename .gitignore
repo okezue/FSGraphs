@@ -1,0 +1,14 @@
+*.tex
+*.bib
+*.aux
+*.log
+*.pdf
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.out
+.lake/
+lake-packages/
+build/
